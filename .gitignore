@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Environment and local state
+.env
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
+pytest-cache-files-*/
+tests/.tmp/
+
+# Runtime data
+data/chroma/
+data/manifests/
+data/observability/

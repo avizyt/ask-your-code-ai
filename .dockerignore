@@ -1,0 +1,12 @@
+.git
+.pytest_cache
+.pytest_tmp
+.venv
+__pycache__
+*.pyc
+build
+dist
+data/chroma
+data/manifests
+data/observability
+tests/.tmp
