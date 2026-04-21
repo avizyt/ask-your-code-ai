@@ -1,4 +1,4 @@
-# Codebase Assistant
+# ask Your Code AI
 
 Production-grade agentic AI codebase assistant for Python repositories, built with FastAPI, LangGraph, ChromaDB, Streamlit, and provider-switchable LLM and embedding backends.
 
